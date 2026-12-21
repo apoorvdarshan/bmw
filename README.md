@@ -6,7 +6,7 @@ This is not a clone — it’s a visual remix that brings BMW's clean branding i
 
 ## 🔗 Live Preview
 
-🌐 [https://bmw.apoorvdarshan.com](https://bmw.apoorvdarshan.com)
+🌐 [https://apoorvdarshan.github.io/bmw/](https://apoorvdarshan.github.io/bmw/)
 
 ## 💻 Source Code
 
