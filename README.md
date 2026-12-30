@@ -4,9 +4,9 @@ A modern, animated BMW landing page built using **HTML, CSS, and JavaScript**, c
 
 This is not a clone — it’s a visual remix that brings BMW's clean branding into an engaging, motion-driven layout.
 
-## 🔗 Live Preview
+## 🔗 Run it
 
-🌐 [https://bmw.apoorvdarshan.com/](https://bmw.apoorvdarshan.com/)
+There is no hosted version. To see it, clone the repository and open `index.html` in a browser.
 
 ## 💻 Source Code
 
